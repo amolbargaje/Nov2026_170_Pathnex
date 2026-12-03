@@ -2,3 +2,4 @@
 1 hour AWS Account Creation.
 1 hour IP Addressing, IP Range, Private IP Address Range.
 1 hour EC2 Creation, login to server using git bash terminal.
+1 hour coding practice.
