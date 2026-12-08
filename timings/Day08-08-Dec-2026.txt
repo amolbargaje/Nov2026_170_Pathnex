@@ -1,0 +1,11 @@
+# What I did today
+# an hour - Revised Linux and git Command
+# 30 mins coding
+# 1 hour coding practice
+# 1 hour AWS EC2, S3, SG, NACL, VPC, ROUT53 services reading. 
+
+## Tomorrow's Task
+# 1 hour in depth AWS EC2, S3, SG, NACL, VPC, ROUT53 services reading.
+# 1 hour coding
+# 1 hour English reading
+# 1 hour Quesion Paper
