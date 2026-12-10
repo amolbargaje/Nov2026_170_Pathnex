@@ -1,0 +1,11 @@
+# What I did today
+# an hour - Revised all AWS Services
+# 30 mins coding
+# 1 hour coding practice
+# 1 hour AWS EC2, S3, SG, NACL, VPC, ROUT53 Autoscaling Lamda,Shield,GardDuty,Amazon Inspector, KMS,Amazon RDS, Amazon Redshifts. 
+
+## Tomorrow's Task
+# 1 hour in depth Autoscaling Lamda,Shield,GardDuty,Amazon Inspector, KMS,Amazon RDS, Amazon Redshifts reading.
+# 1 hour coding
+# 1 hour English reading
+# 1 hour Quesion Paper
